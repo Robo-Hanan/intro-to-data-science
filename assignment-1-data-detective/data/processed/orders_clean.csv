@@ -1,0 +1,201 @@
+order_id,customer_id,city,category,quantity,unit_price,order_date,status,notes,flag_bad_row_length,flag_bad_quantity
+1001,C027,Islamabad,Home,3,3450,5/21/2026,completed,,FALSE,FALSE
+1002,C051,Karachi,Home,2,1950,5/4/2026,completed,fragile,FALSE,FALSE
+1003,C001,Karachi,Electronics,1,7950,3/9/2026,completed,,FALSE,FALSE
+1004,C045,Lahore,Home,1,3550,6/3/2026,completed,,FALSE,FALSE
+1005,C022,Lahore,Electronics,2,8850,5/28/2026,completed,,FALSE,FALSE
+1006,C010,Lahore,Electronics,3,3600,3/16/2026,completed,,FALSE,FALSE
+1007,C036,Karachi,Home,3,2950,4/21/2026,completed,call before delivery,FALSE,FALSE
+1008,C043,Karachi,Home,1,3800,6/19/2026,completed,,FALSE,FALSE
+1009,C014,Islamabad,Home,3,1250,3/16/2026,completed,call before delivery,FALSE,FALSE
+1010,C013,Karachi,Grocery,1,300,6/22/2026,completed,,FALSE,FALSE
+1011,C029,Lahore,Fashion,2,1800,4/10/2026,completed,call before delivery,FALSE,FALSE
+1012,C002,Karachi,Fashion,4,850,,completed,call before delivery,FALSE,FALSE
+1013,C005,Karachi,Grocery,2,1050,6/4/2026,completed,fragile,FALSE,FALSE
+1014,C036,Lahore,Fashion,2,950,3/24/2026,completed,,FALSE,FALSE
+1015,C023,Karachi,Fashion,4,2500,6/28/2026,completed,,FALSE,FALSE
+1016,C011,Lahore,Electronics,1,4700,6/8/2026,completed,,FALSE,FALSE
+1017,C044,Karachi,Home,1,2300,4/22/2026,completed,,FALSE,FALSE
+1018,C032,Karachi,Fashion,2,1800,5/25/2026,completed,,FALSE,FALSE
+1019,C036,Islamabad,Home,1,3600,6/12/2026,completed,,FALSE,FALSE
+1020,C054,Karachi,Electronics,1,3150,6/18/2026,completed,,FALSE,FALSE
+1021,C027,Lahore,Electronics,1,4650,4/20/2026,completed,,FALSE,FALSE
+1022,C010,Karachi,Home,3,3850,3/7/2026,completed,,FALSE,FALSE
+1023,C002,Lahore,Grocery,1,,4/16/2026,completed,,FALSE,FALSE
+1024,C032,Karachi,Grocery,2,1450,5/1/2026,completed,,FALSE,FALSE
+1025,C009,Karachi,Fashion,4,2900,3/2/2026,completed,,FALSE,FALSE
+1026,C017,Lahore,Electronics,2,6650,5/22/2026,completed,,FALSE,FALSE
+1027,C044,Karachi,Fashion,2,3000,6/12/2026,completed,,FALSE,FALSE
+1028,C007,Lahore,Home,2,1400,3/24/2026,completed,,FALSE,FALSE
+1029,C005,Karachi,Home,4,1550,5/23/2026,completed,,FALSE,FALSE
+1030,C035,Karachi,Fashion,1,1850,5/3/2026,completed,,FALSE,FALSE
+1031,C012,Islamabad,Home,,3200,3/26/2026,completed,,FALSE,FALSE
+1032,C051,Lahore,Electronics,1,7450,4/29/2026,completed,,FALSE,FALSE
+1033,C055,Karachi,Home,3,2250,4/2/2026,completed,,FALSE,FALSE
+1034,C025,Islamabad,Home,1,2750,6/1/2026,completed,,FALSE,FALSE
+1035,C037,Islamabad,Grocery,1,950,5/16/2026,completed,,FALSE,FALSE
+1036,C034,Islamabad,Fashion,1,1500,5/29/2026,completed,fragile,FALSE,FALSE
+1037,C005,Karachi,Home,2,2850,3/26/2026,completed,,FALSE,FALSE
+1038,C043,Karachi,Fashion,2,900,6/20/2026,completed,,FALSE,FALSE
+1039,C033,Islamabad,Grocery,2,100,5/27/2026,completed,gift wrap,FALSE,FALSE
+1040,C057,Karachi,Grocery,2,200,,,,TRUE,FALSE
+1041,C003,Lahore,Grocery,1,500,5/30/2026,completed,,FALSE,FALSE
+1042,C052,Islamabad,Grocery,1,700,4/19/2026,completed,,FALSE,FALSE
+1043,C041,Karachi,Home,3,1300,3/5/2026,completed,call before delivery,FALSE,FALSE
+1044,C024,Lahore,Grocery,3,1050,6/22/2026,completed,,FALSE,FALSE
+1045,C016,Lahore,Fashion,2,2150,4/19/2026,completed,,FALSE,FALSE
+1046,C011,Karachi,Electronics,1,5050,4/9/2026,completed,,FALSE,FALSE
+1047,C036,Lahore,Electronics,1,3500,5/6/2026,completed,,FALSE,FALSE
+1048,C007,Lahore,Grocery,1,1200,4/25/2026,completed,,FALSE,FALSE
+1049,C042,Karachi,Fashion,2,2750,3/25/2026,completed,,FALSE,FALSE
+1050,C021,Islamabad,Electronics,2,5750,6/29/2026,completed,,FALSE,FALSE
+1051,C016,Karachi,Home,2,2550,5/31/2026,completed,,FALSE,FALSE
+1052,C030,Karachi,Grocery,2,750,4/28/2026,completed,,FALSE,FALSE
+1053,C040,Karachi,Grocery,1,250,3/25/2026,completed,,FALSE,FALSE
+1054,C052,Karachi,Fashion,,3350,5/30/2026,completed,,FALSE,TRUE
+1055,C033,Lahore,Electronics,2,3000,4/20/2026,completed,gift wrap,FALSE,FALSE
+1056,C001,Karachi,Home,2,1700,3/13/2026,completed,,FALSE,FALSE
+1057,C024,Lahore,Grocery,1,650,3/22/2026,completed,,FALSE,FALSE
+1058,C020,Karachi,Electronics,1,7800,4/21/2026,completed,,FALSE,FALSE
+1059,C057,Karachi,Grocery,4,100,5/24/2026,completed,,FALSE,FALSE
+1060,C058,Karachi,Grocery,4,1250,6/6/2026,completed,,FALSE,FALSE
+1061,C032,Karachi,Electronics,4,8750,4/30/2026,completed,,FALSE,FALSE
+1062,C010,Karachi,Fashion,1,1500,4/8/2026,completed,,FALSE,FALSE
+1063,C012,Lahore,Electronics,2,3750,5/26/2026,completed,,FALSE,FALSE
+1064,C023,Karachi,Fashion,1,1100,3/5/2026,completed,call before delivery,FALSE,FALSE
+1065,C011,Islamabad,Grocery,1,250,3/30/2026,completed,,FALSE,FALSE
+1066,C027,Lahore,Fashion,1,2800,3/25/2026,completed,fragile,FALSE,FALSE
+1067,C021,Karachi,Electronics,4,5300,3/28/2026,completed,fragile,FALSE,FALSE
+1068,C039,Karachi,Fashion,2,2600,5/20/2026,completed,,FALSE,FALSE
+1069,C032,Karachi,Fashion,2,1100,6/19/2026,completed,gift wrap,FALSE,FALSE
+1070,C044,Karachi,Fashion,1,1250,5/27/2026,completed,,FALSE,FALSE
+1071,C014,Karachi,Grocery,2,1200,6/10/2026,completed,,FALSE,FALSE
+1072,C012,Lahore,Fashion,2,1400,5/17/2026,completed,,FALSE,FALSE
+1073,C012,Islamabad,Home,2,3400,3/27/2026,completed,,FALSE,FALSE
+1074,C050,Karachi,Fashion,2,2950,6/7/2026,completed,,FALSE,FALSE
+1075,C026,Karachi,Home,2,1900,4/15/2026,completed,,FALSE,FALSE
+1076,C059,Karachi,Electronics,2,2800,5/25/2026,completed,,FALSE,FALSE
+1077,C060,Karachi,Home,2,,6/23/2026,completed,fragile,FALSE,FALSE
+1078,C016,Islamabad,Home,3,3500,5/18/2026,completed,gift wrap,FALSE,FALSE
+1079,C042,Lahore,Home,1,2400,3/24/2026,completed,,FALSE,FALSE
+1080,C032,Karachi,Home,2,2450,3/6/2026,completed,gift wrap,FALSE,FALSE
+1081,C051,Karachi,Electronics,4,6800,5/15/2026,completed,gift wrap,FALSE,FALSE
+1082,C047,Lahore,Home,1,1800,4/18/2026,completed,,FALSE,FALSE
+1083,C001,Karachi,Electronics,4,6250,5/13/2026,completed,gift wrap,FALSE,FALSE
+1084,C015,Karachi,Grocery,4,1250,5/10/2026,completed,call before delivery,FALSE,FALSE
+1085,C024,Lahore,Electronics,4,4150,5/3/2026,completed,,FALSE,FALSE
+1086,C025,Karachi,Fashion,2,2600,4/27/2026,completed,,FALSE,FALSE
+1087,C024,Karachi,Electronics,3,5700,6/2/2026,completed,gift wrap,FALSE,FALSE
+1088,C039,Karachi,Home,,2900,6/22/2026,completed,,FALSE,FALSE
+1089,C041,Karachi,Home,1,1700,6/5/2026,completed,,FALSE,FALSE
+1090,C042,Islamabad,Fashion,1,2200,3/27/2026,completed,,FALSE,FALSE
+1091,C014,Islamabad,Grocery,1,1150,6/24/2026,completed,,FALSE,FALSE
+1092,C001,Karachi,Fashion,1,3250,3/19/2026,completed,,FALSE,FALSE
+1093,C045,Islamabad,Fashion,4,1900,3/8/2026,completed,,FALSE,FALSE
+1094,C047,Islamabad,Electronics,1,8150,5/2/2026,completed,fragile,FALSE,FALSE
+1095,C028,Karachi,Fashion,3,650,5/21/2026,completed,,FALSE,FALSE
+1096,C026,Islamabad,Fashion,4,2000,5/21/2026,completed,gift wrap,FALSE,FALSE
+1097,C029,Karachi,Home,4,2250,3/3/2026,completed,gift wrap,FALSE,FALSE
+1098,C023,Karachi,Electronics,2,4450,3/22/2026,completed,,FALSE,FALSE
+1099,C045,Lahore,Fashion,1,1550,,completed,,FALSE,FALSE
+1100,C013,Karachi,Home,1,850,5/19/2026,completed,,FALSE,FALSE
+1101,C036,Lahore,Home,1,1850,5/8/2026,completed,,FALSE,FALSE
+1102,C049,Islamabad,Electronics,1,5100,5/29/2026,completed,,FALSE,FALSE
+1103,C006,Karachi,Electronics,4,5600,3/29/2026,completed,,FALSE,FALSE
+1104,C028,Lahore,Home,2,850,4/21/2026,completed,,FALSE,FALSE
+1105,C057,Karachi,Fashion,4,1900,3/5/2026,completed,call before delivery,FALSE,FALSE
+1106,C050,Karachi,Grocery,4,1000,5/1/2026,completed,,FALSE,FALSE
+1107,C050,Islamabad,Electronics,1,8500,6/1/2026,completed,,FALSE,FALSE
+1108,C019,Karachi,Home,1,3150,5/24/2026,completed,call before delivery,FALSE,FALSE
+1109,C059,Karachi,Grocery,4,550,3/7/2026,completed,,FALSE,FALSE
+1110,C032,Karachi,Electronics,1,4250,6/5/2026,completed,,FALSE,FALSE
+1111,C025,Karachi,Fashion,1,1450,5/24/2026,completed,gift wrap,FALSE,FALSE
+1112,C024,Islamabad,Electronics,3,7900,5/5/2026,completed,,FALSE,FALSE
+1113,C036,Karachi,Home,1,2050,3/6/2026,completed,call before delivery,FALSE,FALSE
+1114,C028,Lahore,Fashion,1,3050,6/25/2026,completed,,FALSE,FALSE
+1115,C011,Lahore,Home,1,2150,3/28/2026,completed,,FALSE,FALSE
+1116,C043,Karachi,Electronics,4,5450,6/17/2026,completed,gift wrap,FALSE,FALSE
+1117,C034,Karachi,Fashion,4,1800,3/25/2026,completed,,FALSE,FALSE
+1118,C031,Karachi,Fashion,1,1650,4/17/2026,completed,,FALSE,FALSE
+1119,C057,Lahore,Electronics,1,5600,6/1/2026,completed,,FALSE,FALSE
+1120,C053,Karachi,Grocery,4,350,6/1/2026,completed,,FALSE,FALSE
+1121,C059,Karachi,Fashion,1,1250,6/10/2026,completed,,TRUE,FALSE
+1122,C058,Islamabad,Electronics,1,7300,3/25/2026,completed,call before delivery,FALSE,FALSE
+1123,C011,Karachi,Home,3,3550,4/18/2026,completed,,FALSE,FALSE
+1124,C004,Karachi,Grocery,1,1200,3/1/2026,completed,,FALSE,FALSE
+1125,C008,Lahore,Grocery,4,850,3/7/2026,completed,,FALSE,FALSE
+1126,C012,Karachi,Electronics,2,6250,5/23/2026,completed,gift wrap,FALSE,FALSE
+1127,C050,Karachi,Grocery,2,1250,5/10/2026,completed,,FALSE,FALSE
+1128,C001,Lahore,Fashion,3,1900,6/15/2026,completed,,FALSE,FALSE
+1129,C057,Karachi,Fashion,3,1400,6/17/2026,completed,,FALSE,FALSE
+1130,C042,Karachi,Fashion,3,1700,3/27/2026,completed,,FALSE,FALSE
+1131,C051,Karachi,Fashion,4,1100,3/1/2026,completed,,FALSE,FALSE
+1132,C051,Karachi,Home,1,2150,5/4/2026,completed,,FALSE,FALSE
+1133,C012,Lahore,Electronics,1,5450,6/17/2026,completed,,FALSE,FALSE
+1134,C039,Karachi,Home,4,2050,3/13/2026,completed,,FALSE,FALSE
+1135,C017,Lahore,Grocery,1,400,6/2/2026,completed,,FALSE,FALSE
+1136,C048,Lahore,Fashion,3,700,4/1/2026,completed,,FALSE,FALSE
+1137,C020,Karachi,Home,4,3550,6/7/2026,completed,,FALSE,FALSE
+1138,C030,Karachi,Grocery,3,1200,6/28/2026,completed,,FALSE,FALSE
+1139,C004,Karachi,Grocery,2,850,3/11/2026,completed,call before delivery,FALSE,FALSE
+1140,C040,Karachi,Electronics,4,,6/1/2026,completed,,FALSE,FALSE
+1141,C047,Lahore,Home,3,800,5/20/2026,completed,,FALSE,FALSE
+1142,C037,Lahore,Electronics,2,7150,5/17/2026,completed,,FALSE,FALSE
+1143,C048,Karachi,Grocery,1,350,5/12/2026,completed,,FALSE,FALSE
+1144,C005,Lahore,Fashion,1,1100,6/26/2026,completed,,FALSE,FALSE
+1145,C050,Lahore,Fashion,1,1850,5/8/2026,completed,,FALSE,FALSE
+1146,C059,Lahore,Electronics,1,5050,6/22/2026,completed,,FALSE,FALSE
+1147,C031,Islamabad,Fashion,1,2200,6/16/2026,completed,,FALSE,FALSE
+1148,C018,Lahore,Grocery,4,400,5/27/2026,completed,,FALSE,FALSE
+1149,C035,Karachi,Grocery,2,1300,3/30/2026,completed,,FALSE,FALSE
+1150,C035,Karachi,Home,2,1850,,completed,,FALSE,FALSE
+1151,C028,Islamabad,Grocery,2,950,4/4/2026,completed,,FALSE,FALSE
+1152,C006,Karachi,Fashion,4,2500,5/22/2026,completed,,FALSE,FALSE
+1153,C014,Islamabad,Electronics,2,4650,5/29/2026,completed,,FALSE,FALSE
+1154,C041,Karachi,Home,2,3450,5/27/2026,completed,,FALSE,FALSE
+1155,C028,Lahore,Home,1,850,5/31/2026,completed,,FALSE,FALSE
+1156,C013,Islamabad,Grocery,3,1150,4/3/2026,completed,,FALSE,FALSE
+1157,C038,Lahore,Fashion,3,3450,3/30/2026,completed,,FALSE,FALSE
+1158,C024,Karachi,Fashion,1,2250,4/24/2026,completed,fragile,FALSE,FALSE
+1159,C044,Karachi,Fashion,1,3450,3/30/2026,completed,,FALSE,FALSE
+1160,C042,Lahore,Fashion,4,1300,3/22/2026,completed,,FALSE,FALSE
+1161,C003,Karachi,Electronics,1,8650,6/14/2026,completed,,FALSE,FALSE
+1162,C025,Karachi,Grocery,4,550,4/29/2026,completed,,FALSE,FALSE
+1163,C012,Karachi,Home,2,3200,5/22/2026,completed,gift wrap,FALSE,FALSE
+1164,C052,Islamabad,Grocery,2,600,3/16/2026,completed,,FALSE,FALSE
+1165,C007,Lahore,Home,1,2950,3/6/2026,completed,,FALSE,FALSE
+1166,C036,Karachi,Fashion,2,3100,6/2/2026,completed,call before delivery,FALSE,FALSE
+1167,C052,Karachi,Electronics,3,7600,3/7/2026,completed,fragile,FALSE,FALSE
+1168,C023,Karachi,Home,2,3950,3/12/2026,completed,,FALSE,FALSE
+1169,C026,Karachi,Grocery,2,1100,4/27/2026,completed,call before delivery,FALSE,FALSE
+1170,C027,Karachi,Electronics,1,3150,6/7/2026,completed,,FALSE,FALSE
+1171,C017,Karachi,Grocery,1,1000,,completed,,FALSE,FALSE
+1172,C025,Lahore,Grocery,1,1350,3/25/2026,completed,,FALSE,FALSE
+1173,C049,Karachi,Fashion,4,1500,5/27/2026,completed,gift wrap,FALSE,FALSE
+1174,C018,Islamabad,Electronics,1,4000,6/25/2026,completed,call before delivery,FALSE,FALSE
+1175,C051,Karachi,Fashion,4,1950,4/12/2026,completed,,FALSE,FALSE
+1176,C005,Islamabad,Fashion,4,3300,3/18/2026,completed,,FALSE,FALSE
+1177,C013,Lahore,Electronics,1,7650,5/7/2026,completed,fragile,FALSE,FALSE
+1178,C007,Karachi,Grocery,2,1300,6/24/2026,completed,,FALSE,FALSE
+1179,C046,Karachi,Grocery,2,400,4/23/2026,completed,,FALSE,FALSE
+1180,C053,Karachi,Fashion,1,650,3/22/2026,completed,,FALSE,FALSE
+1181,C039,Karachi,Fashion,2,2500,5/29/2026,completed,,FALSE,FALSE
+1182,C019,Karachi,Grocery,4,200,6/14/2026,completed,,FALSE,FALSE
+1183,C059,Karachi,Home,2,3250,4/24/2026,completed,,FALSE,FALSE
+1184,C031,Karachi,Fashion,3,2650,4/4/2026,completed,,FALSE,FALSE
+1185,C003,Karachi,Home,2,3250,4/10/2026,completed,gift wrap,FALSE,FALSE
+1186,C053,Lahore,Fashion,3,2750,3/7/2026,completed,,FALSE,FALSE
+1187,C012,Karachi,Fashion,3,700,3/17/2026,completed,,FALSE,FALSE
+1188,C033,Karachi,Fashion,4,1100,4/19/2026,completed,fragile,FALSE,FALSE
+1189,C006,Islamabad,Electronics,1,8000,5/28/2026,completed,,FALSE,FALSE
+1190,C025,Karachi,Fashion,2,2100,6/9/2026,completed,,FALSE,FALSE
+1191,C041,Islamabad,Grocery,3,1450,4/13/2026,completed,,FALSE,FALSE
+1192,C014,Lahore,Fashion,1,1100,6/11/2026,completed,call before delivery,FALSE,FALSE
+1193,C001,Karachi,Home,2,850,5/1/2026,completed,,FALSE,FALSE
+1194,C012,Islamabad,Home,1,1050,3/18/2026,completed,,FALSE,FALSE
+1195,C013,Karachi,Home,1,3850,4/10/2026,completed,,FALSE,FALSE
+1196,C042,Karachi,Home,1,2600,4/23/2026,completed,,FALSE,FALSE
+1197,C025,Lahore,Fashion,1,1250,6/20/2026,completed,,FALSE,FALSE
+1198,C057,Karachi,Electronics,4,5900,4/1/2026,completed,fragile,FALSE,FALSE
+1199,C015,Karachi,Grocery,3,1050,4/10/2026,completed,,FALSE,FALSE
+1200,C048,Lahore,Electronics,2,3100,5/13/2026,completed,,FALSE,FALSE
