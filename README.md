@@ -9,7 +9,8 @@
 | # | Assignment | Folder | Notebook | What it covers |
 |---|---|---|---|---|
 | 1 | Data Detective | [`assignment-1-data-detective`](assignment-1-data-detective) | [Assignment_1_Data_Detective.ipynb](assignment-1-data-detective/Assignment_1_Data_Detective.ipynb) | Profiling, cleaning, decision log, data tests, owner questions |
-| 2 | Bonus: The Statistical Story | [`bonus-assignment-statistical-story`](bonus-assignment-statistical-story) | [Bonus_Statistical_Story.ipynb](bonus-assignment-statistical-story/Bonus_Statistical_Story.ipynb) | Summaries, outliers, section comparison, correlation, one-page story |
+| 2 | Evidence to Insight (SQL) | [`assignment-2-evidence-to-insight`](assignment-2-evidence-to-insight) | [Assignment_2.ipynb](assignment-2-evidence-to-insight/Assignment_2.ipynb) | SQL joins and grouping, revenue analysis, payments, fan-out check, findings |
+| Bonus | The Statistical Story | [`bonus-assignment-statistical-story`](bonus-assignment-statistical-story) | [Bonus_Statistical_Story.ipynb](bonus-assignment-statistical-story/Bonus_Statistical_Story.ipynb) | Summaries, outliers, section comparison, correlation, one-page story |
 
 ## Mini-labs
 
@@ -28,4 +29,4 @@
 |---|---|
 | 1 | Open any notebook in Google Colab |
 | 2 | Choose **Runtime > Run all** |
-| 3 | The data loads automatically from the course repository |
+| 3 | The data loads automatically from the course repository. For Assignment 2, first upload [`shop.db`](assignment-2-evidence-to-insight/shop.db) to the Colab session |
